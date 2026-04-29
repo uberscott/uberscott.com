@@ -1,8 +1,8 @@
-baseURL = "http://uberscott.com/"
+baseURL = "https://uberscott.com/"
 languageCode = "en-us"
 title = "Uberscott"
 theme = "uberscott"
 
 [caches]
   [caches.images]
-    dir = ':cacheDir/images'
+    dir = 'images'
